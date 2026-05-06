@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>阿公好懂的兩人版三國殺</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="lesson" aria-live="polite">
+        <header class="topbar">
+          <div>
+            <p class="kicker" id="sectionLabel">先會玩</p>
+            <h1 id="stepTitle">兩人版三國殺</h1>
+          </div>
+          <button class="sound-button" id="speakButton" type="button">
+            <span aria-hidden="true">聽</span>
+            <span>聽這一頁</span>
+          </button>
+        </header>
+
+        <div class="progress-wrap" aria-label="教學進度">
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <span id="stepCounter">1 / 12</span>
+        </div>
+
+        <article class="stage">
+          <div class="players" aria-hidden="true">
+            <div class="player lord">
+              <span class="role-mark">主</span>
+              <strong>主公</strong>
+              <small>多 1 點體力</small>
+            </div>
+            <div class="duel-line"></div>
+            <div class="player rebel">
+              <span class="role-mark">反</span>
+              <strong>反賊</strong>
+              <small>打倒主公</small>
+            </div>
+          </div>
+
+          <div class="lesson-card">
+            <p class="big-line" id="mainLine">一個人當主公，一個人當反賊。</p>
+            <p class="plain-text" id="supportText">不用猜身分，直接開始打。阿公只要知道：自己的目標是打倒對方。</p>
+            <div class="visual-area" id="visualArea"></div>
+          </div>
+        </article>
+
+        <nav class="controls" aria-label="教學控制">
+          <button class="secondary" id="prevButton" type="button">上一頁</button>
+          <button class="primary" id="nextButton" type="button">下一頁</button>
+        </nav>
+      </section>
+
+      <aside class="side-panel" aria-label="快速查牌">
+        <div class="panel-header">
+          <p class="kicker">忘記就看這裡</p>
+          <h2>快速查牌</h2>
+        </div>
+
+        <div class="reminder-box">
+          <h3>阿公版重點</h3>
+          <ul>
+            <li>輪到你：摸 2 張，想打就出殺。</li>
+            <li>被殺：有閃就出閃。</li>
+            <li>沒血：趕快用桃。</li>
+            <li>手牌很多：不用丟，留著也可以。</li>
+          </ul>
+        </div>
+
+        <div class="lookup-tabs" role="tablist" aria-label="牌類">
+          <button class="tab active" type="button" data-tab="basic" role="tab" aria-selected="true">基本牌</button>
+          <button class="tab" type="button" data-tab="equip" role="tab" aria-selected="false">裝備牌</button>
+          <button class="tab" type="button" data-tab="trick" role="tab" aria-selected="false">錦囊牌</button>
+        </div>
+
+        <div class="lookup-content" id="lookupContent"></div>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
